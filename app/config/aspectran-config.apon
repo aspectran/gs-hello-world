@@ -1,3 +1,20 @@
+logging: {
+    console: false
+    profiles: {
+        dev: {
+            level: {
+                com.aspectran: debug
+            }
+        }
+        prod: {
+            console: false
+            level: {
+                root: info
+                com.aspectran: info
+            }
+        }
+    }
+}
 context: {
     name: root
     rules: /config/aspectran-rules.xml
